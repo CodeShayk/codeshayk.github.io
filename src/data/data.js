@@ -50,7 +50,7 @@ export const books = [
         label: "AI Series, Book 2",
         title: "From Problems to Patterns: Agentic UI in .NET",
         subtitle: "Building Agentic User Interfaces with the AG-UI Protocol in .NET",
-        cover: "covers/agentic-ui.jpg",
+        cover: "covers/agentic-ui.jpg?v=2",
         overview:
             "One solution with a folder per chapter, from a first AG-UI stream to Blazor, MAUI and desktop clients, tool approvals, generative UI and security. Every agent runs without an API key.",
         buy: { href: "https://www.amazon.co.uk/Problems-Patterns-Building-Interfaces-Protocol-ebook/dp/B0HMJVHVWB", label: "Buy on Amazon" },
@@ -61,13 +61,13 @@ export const books = [
         level: "Advanced",
         series: "ai",
         label: "AI Series, Book 3",
-        badge: { text: "Coming Soon", kind: "soon" },
+        badge: { text: "New Release", kind: "new" },
         title: "From Problems to Patterns: Enterprise RAG Engineering with .NET",
         subtitle: "Building Grounded, Secure, and Production-Ready Retrieval-Augmented Generation Systems",
-        cover: "covers/enterprise-rag.jpg",
+        cover: "covers/enterprise-rag.jpg?v=2",
         overview:
             "Runnable code for all 25 chapters in one solution, from a first RAG pipeline through hybrid retrieval, reranking, GraphRAG and security to a capstone. Targets .NET 10.",
-        buy: null,
+        buy: { href: "https://www.amazon.co.uk/dp/B0HT75X7SP", label: "Buy on Amazon" },
         repo: "enterprise-rag-dotnet-samples"
     },
     {
